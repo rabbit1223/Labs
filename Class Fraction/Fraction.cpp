@@ -23,7 +23,7 @@ void Fraction::reduce() noexcept
 }
 Fraction::Fraction(int32_t _numerator, int32_t _denominator)
 {
-	if (_denominator == 0) throw "на ноль делить очень-очень плохо";
+	if (_denominator == 0) throw "Г­Г  Г­Г®Г«Гј Г¤ГҐГ«ГЁГІГј Г®Г·ГҐГ­Гј-Г®Г·ГҐГ­Гј ГЇГ«Г®ГµГ®";
 	numerator = _numerator;
 	denominator = _denominator;
 	reduce();
@@ -32,7 +32,7 @@ Fraction::Fraction(const Fraction& rhs) : denominator(rhs.denominator),
 numerator(rhs.numerator)
 {
 }
-Fraction::~Fraction()noexcept//деструктор 
+Fraction::~Fraction()noexcept//Г¤ГҐГ±ГІГ°ГіГЄГІГ®Г° 
 {
 }
 int32_t Fraction::get_numerator() const noexcept
@@ -47,7 +47,7 @@ int32_t Fraction::get_denominator() const noexcept
 
 void Fraction::set_denominator(const int32_t  new_denominator)
 {
-	if (new_denominator == 0) throw "на ноль нельзя делить";
+	if (new_denominator == 0) throw "Г­Г  Г­Г®Г«Гј Г­ГҐГ«ГјГ§Гї Г¤ГҐГ«ГЁГІГј";
 	denominator = new_denominator;
 	reduce();
 }
@@ -155,7 +155,7 @@ Fraction& Fraction::operator*(const int32_t rhs)
 }
 Fraction& Fraction::operator/(const Fraction& rhs)
 {
-	if (rhs.numerator == 0) throw "на ноль нельзя делить";
+	if (rhs.numerator == 0) throw "Г­Г  Г­Г®Г«Гј Г­ГҐГ«ГјГ§Гї Г¤ГҐГ«ГЁГІГј";
 	int32_t num = numerator * rhs.denominator;
 	int32_t den = denominator * rhs.numerator;
 	if (den < 0)            
@@ -171,7 +171,7 @@ Fraction& Fraction::operator/(const Fraction& rhs)
 
 Fraction& Fraction::operator/(const int32_t rhs)
 {
-	if (rhs == 0) throw "на ноль нельзя делить";
+	if (rhs == 0) throw "Г­Г  Г­Г®Г«Гј Г­ГҐГ«ГјГ§Гї Г¤ГҐГ«ГЁГІГј";
 	denominator *= rhs;
 	if (denominator < 0)
 	{
@@ -190,7 +190,7 @@ Fraction& operator*(int32_t lhs, Fraction& rhs)
 }
 Fraction& operator/(int32_t lhs, Fraction& rhs)
 {
-	if (rhs.numerator == 0) throw "на ноль нельзя делить";
+	if (rhs.numerator == 0) throw "Г­Г  Г­Г®Г«Гј Г­ГҐГ«ГјГ§Гї Г¤ГҐГ«ГЁГІГј";
 	int32_t num = lhs * rhs.denominator;
 	int32_t den = rhs.numerator;
 	if (den < 0)
@@ -205,7 +205,7 @@ Fraction& operator/(int32_t lhs, Fraction& rhs)
 }
 Fraction Fraction::operator~() const
 {
-	if (numerator == 0) throw "у нуля нет обратного элемента";
+	if (numerator == 0) throw "Гі Г­ГіГ«Гї Г­ГҐГІ Г®ГЎГ°Г ГІГ­Г®ГЈГ® ГЅГ«ГҐГ¬ГҐГ­ГІГ ";
 	if (numerator < 0)
 	{
 		return Fraction(-denominator, -numerator);
