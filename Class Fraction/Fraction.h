@@ -11,11 +11,11 @@ private:
 	int32_t denominator;
 	void reduce() noexcept;
 public:
-	Fraction(int32_t = 0, int32_t = 1); //конструктор с параметрами
-	//Fraction(); //конструктор по умолчанию
-	Fraction(const Fraction&); //конструктор копирования
+	Fraction(int32_t = 0, int32_t = 1); //ГЄГ®Г­Г±ГІГ°ГіГЄГІГ®Г° Г± ГЇГ Г°Г Г¬ГҐГІГ°Г Г¬ГЁ
+	//Fraction(); //ГЄГ®Г­Г±ГІГ°ГіГЄГІГ®Г° ГЇГ® ГіГ¬Г®Г«Г·Г Г­ГЁГѕ
+	Fraction(const Fraction&); //ГЄГ®Г­Г±ГІГ°ГіГЄГІГ®Г° ГЄГ®ГЇГЁГ°Г®ГўГ Г­ГЁГї
 
-	~Fraction() noexcept; //деструктор
+	~Fraction() noexcept; //Г¤ГҐГ±ГІГ°ГіГЄГІГ®Г°
 
 	int32_t get_numerator() const noexcept;
 	int32_t get_denominator() const noexcept;
